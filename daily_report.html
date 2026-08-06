@@ -72,14 +72,25 @@
     box-shadow:0 3px 0 var(--mustard-deep);
   }
   .back-link{
-    position:absolute; top:18px; left:18px;
+    display:table;
+    margin:14px auto 0;
     font-family:'Baloo 2',sans-serif; font-weight:700; font-size:13px;
     color:#fbf6e6; background:rgba(0,0,0,0.22);
     padding:8px 14px; border-radius:9px; text-decoration:none;
     border:1px solid rgba(251,246,230,0.35);
+    white-space:nowrap;
     z-index:2;
   }
   .back-link:hover{ background:rgba(0,0,0,0.35); }
+
+  @media (max-width:600px){
+    header.top{ padding:20px 16px 18px; }
+    .back-link{
+      margin-top:12px;
+      font-size:12px;
+      padding:7px 12px;
+    }
+  }
 
   .layout{ max-width:900px; margin:0 auto; padding:22px 20px 40px; }
 
@@ -172,8 +183,8 @@
 <body>
 
 <header class="top">
-  <a class="back-link" href="index.html">← Billing</a>
   <h1 class="shop-name">Madurai Shri Muniyandi Vilas</h1>
+  <a class="back-link" href="index.html">← Billing</a>
   <span class="shop-caption">Daily Report</span>
 </header>
 
